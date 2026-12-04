@@ -425,12 +425,50 @@ SEF-PNet: "SEF-PNet:Speaker encoder-free personalized speech enhancement with lo
 
 To examine the robustness of the TSE capability beyond the controlled setting, we evaluate SEROM under two additional conditions on the SIR-controlled test set: **Reverb**, where reverberation is applied only to the target speech in the mixture while the enrollment remains clean, and **Delay**, where a 1-s interferer-only segment is inserted between the enrollment and the mixture. Results are averaged over all SIRs, using a 3-s enrollment.
 
-| Input | Condition | DNSMOS ↑ | UTMOS ↑ | SECS ↑ | CER / WER (%) ↓ |
-|---|---|---|---|---|---|
-| Enroll | Reverb | 3.20 | 3.41 | 0.46 | 46.92 / 62.42 |
-| Enroll | Delay | 3.23 | 3.46 | 0.56 | 34.67 / 44.21 |
-| Scale-matched | Reverb | 3.19 | 3.37 | 0.48 | 45.36 / 60.47 |
-| Scale-matched | Delay | 3.24 | 3.44 | 0.59 | 30.50 / 39.57 |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Input</th>
+      <th align="center">Condition</th>
+      <th align="center">DNSMOS ↑</th>
+      <th align="center">UTMOS ↑</th>
+      <th align="center">SECS ↑</th>
+      <th align="center">CER / WER (%) ↓</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" rowspan="2">Enroll</td>
+      <td align="center">Reverb</td>
+      <td align="center">3.20</td>
+      <td align="center">3.41</td>
+      <td align="center">0.46</td>
+      <td align="center">46.92 / 62.42</td>
+    </tr>
+    <tr>
+      <td align="center">Delay</td>
+      <td align="center">3.23</td>
+      <td align="center">3.46</td>
+      <td align="center">0.56</td>
+      <td align="center">34.67 / 44.21</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" rowspan="2">Scale-matched</td>
+      <td align="center">Reverb</td>
+      <td align="center">3.19</td>
+      <td align="center">3.37</td>
+      <td align="center">0.48</td>
+      <td align="center">45.36 / 60.47</td>
+    </tr>
+    <tr>
+      <td align="center">Delay</td>
+      <td align="center">3.24</td>
+      <td align="center">3.44</td>
+      <td align="center">0.59</td>
+      <td align="center">30.50 / 39.57</td>
+    </tr>
+  </tbody>
+</table>
 
 Both conditions degrade intelligibility and speaker similarity compared with the standard setting (Enroll: CER 22.95%, SECS 0.68), with a larger drop under reverberation, indicating that a mismatch in recording conditions between the enrollment and the target speech hinders target extraction. Perceptual quality metrics remain largely unchanged.
 
@@ -438,14 +476,64 @@ Both conditions degrade intelligibility and speaker similarity compared with the
 
 We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-controlled test set. Results are averaged over all SIRs.
 
-| Input | Duration | DNSMOS ↑ | UTMOS ↑ | SECS ↑ | CER / WER (%) ↓ |
-|---|---|---|---|---|---|
-| Enroll | 1 s | 3.24 | 3.56 | 0.54 | 38.09 / 50.57 |
-| Enroll | 3 s | 3.23 | 3.50 | 0.68 | 22.95 / 31.32 |
-| Enroll | 6 s | 3.24 | 3.46 | 0.76 | 12.48 / 18.23 |
-| Scale-matched | 1 s | 3.24 | 3.55 | 0.55 | 37.15 / 49.35 |
-| Scale-matched | 3 s | 3.24 | 3.48 | 0.71 | 19.22 / 26.66 |
-| Scale-matched | 6 s | 3.24 | 3.48 | 0.78 | 8.35 / 12.87 |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Input</th>
+      <th align="center">Duration</th>
+      <th align="center">DNSMOS ↑</th>
+      <th align="center">UTMOS ↑</th>
+      <th align="center">SECS ↑</th>
+      <th align="center">CER / WER (%) ↓</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" rowspan="3">Enroll</td>
+      <td align="center">1 s</td>
+      <td align="center">3.24</td>
+      <td align="center">3.56</td>
+      <td align="center">0.54</td>
+      <td align="center">38.09 / 50.57</td>
+    </tr>
+    <tr>
+      <td align="center">3 s</td>
+      <td align="center">3.23</td>
+      <td align="center">3.50</td>
+      <td align="center">0.68</td>
+      <td align="center">22.95 / 31.32</td>
+    </tr>
+    <tr>
+      <td align="center">6 s</td>
+      <td align="center">3.24</td>
+      <td align="center">3.46</td>
+      <td align="center">0.76</td>
+      <td align="center">12.48 / 18.23</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" rowspan="3">Scale-matched</td>
+      <td align="center">1 s</td>
+      <td align="center">3.24</td>
+      <td align="center">3.55</td>
+      <td align="center">0.55</td>
+      <td align="center">37.15 / 49.35</td>
+    </tr>
+    <tr>
+      <td align="center">3 s</td>
+      <td align="center">3.24</td>
+      <td align="center">3.48</td>
+      <td align="center">0.71</td>
+      <td align="center">19.22 / 26.66</td>
+    </tr>
+    <tr>
+      <td align="center">6 s</td>
+      <td align="center">3.24</td>
+      <td align="center">3.48</td>
+      <td align="center">0.78</td>
+      <td align="center">8.35 / 12.87</td>
+    </tr>
+  </tbody>
+</table>
 
 Longer enrollment consistently improves intelligibility and speaker similarity, as it provides more speaker information for the model to refer to. The benefit of scale matching also grows with enrollment duration, reducing CER by 0.94, 3.73, and 4.13 percentage points for 1-, 3-, and 6-s enrollments, respectively. Perceptual quality metrics remain stable across durations.
 
