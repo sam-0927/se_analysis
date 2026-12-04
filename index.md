@@ -537,7 +537,7 @@ We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-
 
 Longer enrollment consistently improves intelligibility and speaker similarity, as it provides more speaker information for the model to refer to. The benefit of scale matching also grows with enrollment duration, reducing CER by 0.94, 3.73, and 4.13 percentage points for 1-, 3-, and 6-s enrollments, respectively. Perceptual quality metrics remain stable across durations.
 
-<h3>TSE-trained SEROM</h3>
+## TSE-trained SEROM
 
 <p>
 To further examine the potential of the SEROM architecture for TSE, we train a TSE-specific variant on Libri2Mix train-100. The model follows the SEROM w/o CTC architecture, while a speaker embedding extracted by ECAPA-TDNN is projected and added to each decoder block for target-speaker conditioning. Despite using substantially less training data than SoloSpeech, which is trained on train-360, the model achieves better DNSMOS, UTMOS, and CER/WER, with slightly lower SECS.
