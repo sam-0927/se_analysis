@@ -437,7 +437,7 @@ To examine the robustness of the TSE capability beyond the controlled setting, w
   </thead>
   <tbody>
     <tr>
-      <td align="center" valign="middle" rowspan="2">Enroll</td>
+      <td align="center" valign="middle" rowspan="2">Enrollment</td>
       <td align="center">Reverb</td>
       <td align="center">3.20</td>
       <td align="center">3.41</td>
@@ -488,7 +488,7 @@ We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-
   </thead>
   <tbody>
     <tr>
-      <td align="center" valign="middle" rowspan="3">Enroll</td>
+      <td align="center" valign="middle" rowspan="3">Enrollment</td>
       <td align="center">1 s</td>
       <td align="center">3.24</td>
       <td align="center">3.56</td>
