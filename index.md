@@ -421,8 +421,7 @@ SEF-PNet: "SEF-PNet:Speaker encoder-free personalized speech enhancement with lo
 </table>
 </div>
 
-## Robustness to Recording Mismatch and Partial Overlap
-
+<h3>Robustness to Recording Mismatch and Partial Overlap</h3>
 To examine the robustness of the TSE capability beyond the controlled setting, we evaluate SEROM under two additional conditions on the SIR-controlled test set: **Reverb**, where reverberation is applied only to the target speech in the mixture while the enrollment remains clean, and **Delay**, where a 1-s interferer-only segment is inserted between the enrollment and the mixture. Results are averaged over all SIRs, using a 3-s enrollment.
 
 <table>
@@ -472,7 +471,7 @@ To examine the robustness of the TSE capability beyond the controlled setting, w
 
 Both conditions degrade intelligibility and speaker similarity compared with the standard setting (Enroll: CER 22.95%, SECS 0.68), with a larger drop under reverberation, indicating that a mismatch in recording conditions between the enrollment and the target speech hinders target extraction. Perceptual quality metrics remain largely unchanged.
 
-## Effect of Enrollment Duration
+<h3>Effect of Enrollment Duration</h3>
 
 We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-controlled test set. Results are averaged over all SIRs.
 
@@ -537,7 +536,7 @@ We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-
 
 Longer enrollment consistently improves intelligibility and speaker similarity, as it provides more speaker information for the model to refer to. The benefit of scale matching also grows with enrollment duration, reducing CER by 0.94, 3.73, and 4.13 percentage points for 1-, 3-, and 6-s enrollments, respectively. Perceptual quality metrics remain stable across durations.
 
-## TSE-trained SEROM
+<h3>TSE-trained SEROM</h3>
 
 <p>
 To further examine the potential of the SEROM architecture for TSE, we train a TSE-specific variant on Libri2Mix train-100. The model follows the SEROM w/o CTC architecture, while a speaker embedding extracted by ECAPA-TDNN is projected and added to each decoder block for target-speaker conditioning. Despite using substantially less training data than SoloSpeech, which is trained on train-360, the model achieves better DNSMOS, UTMOS, and CER/WER, with slightly lower SECS.
