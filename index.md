@@ -421,6 +421,34 @@ SEF-PNet: "SEF-PNet:Speaker encoder-free personalized speech enhancement with lo
 </table>
 </div>
 
+## Robustness to Recording Mismatch and Partial Overlap
+
+To examine the robustness of the TSE capability beyond the controlled setting, we evaluate SEROM under two additional conditions on the SIR-controlled test set: **Reverb**, where reverberation is applied only to the target speech in the mixture while the enrollment remains clean, and **Delay**, where a 1-s interferer-only segment is inserted between the enrollment and the mixture. Results are averaged over all SIRs, using a 3-s enrollment.
+
+| Input | Condition | DNSMOS ↑ | UTMOS ↑ | SECS ↑ | CER / WER (%) ↓ |
+|---|---|---|---|---|---|
+| Enroll | Reverb | 3.20 | 3.41 | 0.46 | 46.92 / 62.42 |
+| Enroll | Delay | 3.23 | 3.46 | 0.56 | 34.67 / 44.21 |
+| Scale-matched | Reverb | 3.19 | 3.37 | 0.48 | 45.36 / 60.47 |
+| Scale-matched | Delay | 3.24 | 3.44 | 0.59 | 30.50 / 39.57 |
+
+Both conditions degrade intelligibility and speaker similarity compared with the standard setting (Enroll: CER 22.95%, SECS 0.68), with a larger drop under reverberation, indicating that a mismatch in recording conditions between the enrollment and the target speech hinders target extraction. Perceptual quality metrics remain largely unchanged.
+
+## Effect of Enrollment Duration
+
+We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-controlled test set. Results are averaged over all SIRs.
+
+| Input | Duration | DNSMOS ↑ | UTMOS ↑ | SECS ↑ | CER / WER (%) ↓ |
+|---|---|---|---|---|---|
+| Enroll | 1 s | 3.24 | 3.56 | 0.54 | 38.09 / 50.57 |
+| Enroll | 3 s | 3.23 | 3.50 | 0.68 | 22.95 / 31.32 |
+| Enroll | 6 s | 3.24 | 3.46 | 0.76 | 12.48 / 18.23 |
+| Scale-matched | 1 s | 3.24 | 3.55 | 0.55 | 37.15 / 49.35 |
+| Scale-matched | 3 s | 3.24 | 3.48 | 0.71 | 19.22 / 26.66 |
+| Scale-matched | 6 s | 3.24 | 3.48 | 0.78 | 8.35 / 12.87 |
+
+Longer enrollment consistently improves intelligibility and speaker similarity, as it provides more speaker information for the model to refer to. The benefit of scale matching also grows with enrollment duration, reducing CER by 0.94, 3.73, and 4.13 percentage points for 1-, 3-, and 6-s enrollments, respectively. Perceptual quality metrics remain stable across durations.
+
 <h3>TSE-trained SEROM</h3>
 
 <p>
