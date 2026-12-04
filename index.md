@@ -546,30 +546,30 @@ To further examine the potential of the SEROM architecture for TSE, we train a T
 <table>
   <thead>
     <tr>
-      <th>Model</th>
-      <th>Training set</th>
-      <th>DNSMOS ↑</th>
-      <th>UTMOS ↑</th>
-      <th>SECS ↑</th>
-      <th>CER / WER (%) ↓</th>
+      <th align="center">Model</th>
+      <th align="center">Training set</th>
+      <th align="center">DNSMOS ↑</th>
+      <th align="center">UTMOS ↑</th>
+      <th align="center">SECS ↑</th>
+      <th align="center">CER / WER (%) ↓</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>SoloSpeech</td>
-      <td>train-360</td>
-      <td>3.22</td>
-      <td>3.56</td>
-      <td><strong>0.71</strong></td>
-      <td>12.04 / 19.54</td>
+      <td align="center">SoloSpeech</td>
+      <td align="center">train-360</td>
+      <td align="center">3.22</td>
+      <td align="center">3.56</td>
+      <td align="center"><strong>0.71</strong></td>
+      <td align="center">12.04 / 19.54</td>
     </tr>
     <tr>
-      <td>SEROM-TSE</td>
-      <td>train-100</td>
-      <td><strong>3.26</strong></td>
-      <td><strong>3.57</strong></td>
-      <td>0.699</td>
-      <td><strong>6.85 / 11.90</strong></td>
+      <td align="center">SEROM-TSE</td>
+      <td align="center">train-100</td>
+      <td align="center"><strong>3.26</strong></td>
+      <td align="center"><strong>3.57</strong></td>
+      <td align="center">0.699</td>
+      <td align="center"><strong>6.85 / 11.90</strong></td>
     </tr>
   </tbody>
 </table>
