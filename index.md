@@ -420,10 +420,9 @@ SEF-PNet: "SEF-PNet:Speaker encoder-free personalized speech enhancement with lo
 </tr>
 </table>
 </div>
-
+<!--
 <h3>Robustness to Recording Mismatch and Partial Overlap</h3>
 To examine the robustness of the TSE capability beyond the controlled setting, we evaluate SEROM under two additional conditions on the SIR-controlled test set: **Reverb**, where reverberation is applied only to the target speech in the mixture while the enrollment remains clean, and **Delay**, where a 1-s interferer-only segment is inserted between the enrollment and the mixture. Results are averaged over all SIRs, using a 3-s enrollment.
-
 <table>
   <thead>
     <tr>
@@ -468,9 +467,8 @@ To examine the robustness of the TSE capability beyond the controlled setting, w
     </tr>
   </tbody>
 </table>
-
 Both conditions degrade intelligibility and speaker similarity compared with the standard setting (Enroll: CER 22.95%, SECS 0.68), with a larger drop under reverberation, indicating that a mismatch in recording conditions between the enrollment and the target speech hinders target extraction. Perceptual quality metrics remain largely unchanged.
-
+-->
 <h3>Effect of Enrollment Duration</h3>
 
 We further evaluate SEROM with enrollment durations of 1, 3, and 6 s on the SIR-controlled test set. Results are averaged over all SIRs.
